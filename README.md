@@ -14,13 +14,15 @@ Tingginya penggunaan media sosial seperti Twitter (sekarang X) di Indonesia memi
 
 ## 2. Referensi
 
+## 2. Referensi
+
 | | |
 |---|---|
 | **Judul paper** | Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter |
 | **Penulis & tahun** | Muhammad Okky Ibrohim & Indra Budi (2019) |
 | **Jurnal / konferensi** | Proceedings of the Third Workshop on Abusive Language Online (ALW3), hlm. 46–57 |
-| **DOI / link paper** | https://doi.org |
-| **Repositori GitHub** | https://github.com |
+| **DOI / link paper** | [10.18653/v1/W19-3506](https://scholar.ui.ac.id/en/publications/multi-label-hate-speech-and-abusive-language-detection-in-indones/) |
+| **Repositori GitHub** | [okkyibrohim/id-multi-label-hate-speech-and-abusive-language-detection](https://github.com) |
 
 ## 3. Metode
 
@@ -57,5 +59,5 @@ Kualitas pembersihan dan normalisasi teks sangat menentukan performa model pemro
 
 ## 9. Sumber
 
-1. Ibrohim, M. O., & Budi, I. (2019). Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter. *Proceedings of the Third Workshop on Abusive Language Online*, 46–57. https://doi.org
-2. Repositori Dataset Multi-Label Hate Speech Bahasa Indonesia: https://github.com
+1. Ibrohim, M. O., & Budi, I. (2019). Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter. *Proceedings of the Third Workshop on Abusive Language Online*, 46–57. Tersedia di: [Scholar UI](https://scholar.ui.ac.id/en/publications/multi-label-hate-speech-and-abusive-language-detection-in-indones/)
+2. Repositori Dataset Multi-Label Hate Speech Bahasa Indonesia: [GitHub okkyibrohim](https://github.com)
