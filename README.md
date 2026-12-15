@@ -53,7 +53,7 @@ Kualitas pembersihan dan normalisasi teks sangat menentukan performa model pemro
 
 **Notebook yang dicoba:** Notebook uji coba klasifikasi *multi-label* (`uji_coba_hatespeech.ipynb`) yang dibuat di Google Colab menggunakan dataset `re_dataset.csv` dan `new_kamusalay.csv` dari repositori GitHub acuan dengan metode TF-IDF dan *Multi-Output Random Forest*.
 
-<img src="Output-M11-Muhammad Syahnan.jpg" alt="Hasil Uji Coba Google Colab" width="100%">
+<img src="Output-M11-Muhammad Syahnan.jpg.png" alt="Hasil Uji Coba Google Colab" width="100%">
 
 ## 9. Sumber
 
