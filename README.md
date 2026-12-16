@@ -55,9 +55,11 @@ Kualitas pembersihan dan normalisasi teks sangat menentukan performa model pemro
 
 **Notebook yang dicoba:** Notebook uji coba klasifikasi *multi-label* (`uji_coba_hatespeech.ipynb`) yang dibuat di Google Colab menggunakan dataset `re_dataset.csv` dan `new_kamusalay.csv` dari repositori GitHub acuan dengan metode TF-IDF dan *Multi-Output Random Forest*.
 
+**Tautan Google Colab:** [Buka Notebook Uji Coba di Google Colab](https://colab.research.google.com/drive/1-jVqYdBhBAkHB5SgezVev8GpXQ1qYPCT#scrollTo=lH0P5TmNvLS-)
+
 <img src="Output-M11-Muhammad Syahnan.jpg.png" alt="Hasil Uji Coba Google Colab" width="100%">
 
 ## 9. Sumber
 
-1. Ibrohim, M. O., & Budi, I. (2019). Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter. *Proceedings of the Third Workshop on Abusive Language Online*, 46–57. Tersedia di: [Scholar UI](https://scholar.ui.ac.id/en/publications/multi-label-hate-speech-and-abusive-language-detection-in-indones/)
+1. Ibrohim, M. O., & Budi, I. (2019). Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter. *Proceedings of the Third Workshop on Abusive Language Online*, 46–57. Tersedia di: [Scholar UI](https://ui.ac.id)
 2. Repositori Dataset Multi-Label Hate Speech Bahasa Indonesia: [GitHub okkyibrohim](https://github.com)
